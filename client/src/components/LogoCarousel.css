@@ -1,0 +1,48 @@
+/* src/components/LogoCarousel.css */
+.logo-carousel {
+  overflow: hidden;
+  padding: 10px 0;
+}
+.logo img {
+  height: 50px;
+  object-fit: contain;
+  background: none; /* Ensure no CSS background */
+  filter: drop-shadow(0 0 0 transparent); /* Remove possible shadows */
+}
+
+
+
+
+.logo-track {
+  display: flex;
+  animation: scroll-left 20s linear infinite;
+}
+
+.logo {
+  flex: 0 0 auto;
+  width: 200px; /* each logo block */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo img {
+  max-width: 120px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Right-to-left scrolling */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Pause animation on hover */
+.logo-carousel:hover .logo-track {
+  animation-play-state: paused;
+}
